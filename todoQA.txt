@@ -53,6 +53,12 @@ Atualizado em 03/11/2026 (versão 2). Os números são fixos (servem de referên
 - node tests/testes.js: 15 de 15 passaram depois de incluir o Simulador de Circuitos.
 - Playwright em 360, 768, 1024 e 1920 px: sem estouro horizontal e sem erro de JavaScript.
 
+20 [resolvido 28/11/2026] Conversor para Markdown (MarkItDown da Microsoft via Pyodide) em utilitários, junto do Gerador de QR Code.
+
+=== QA (28/11/2026)
+- Novo app 20: Conversor para Markdown (utilitários, ao lado do QR Code), figura img/apps/markdown.jpg tirada da tela real.
+- node tests/testes.js: 15 de 15 passaram.
+
 === QA (16/11/2026)
 - node tests/testes.js: 15 de 15 passaram depois de incluir o Gerador de Horários.
 

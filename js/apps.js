@@ -163,6 +163,17 @@ const APPS = [
         codigo: 'https://github.com/MarlonSigales/gerador-de-qrcode-por-link',
         imagem: 'img/apps/qrcode.jpg',
         etiquetas: ['QR Code']
+    },
+    {
+        id: 'markdown',
+        ativo: true,
+        categoria: 'utilitarios',
+        nome: 'Conversor para Markdown',
+        descricao: 'Transforma PDF, Word, PowerPoint, Excel, HTML e outros arquivos em .md com o MarkItDown da Microsoft, sem enviar nada a servidor.',
+        url: 'https://marlonsigales.github.io/conversorMarkItDown/',
+        codigo: 'https://github.com/MarlonSigales/conversorMarkItDown',
+        imagem: 'img/apps/markdown.jpg',
+        etiquetas: ['Markdown', 'PDF', 'Word', 'MarkItDown']
     }
 ];
 
