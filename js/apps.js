@@ -22,7 +22,7 @@ const CATEGORIAS = [
     { id: 'pi', nome: 'Propriedade intelectual', descricao: 'Do invento ao pedido de patente.' },
     { id: 'decisao', nome: 'Apoio à decisão', descricao: 'Escolher entre alternativas com critérios explícitos.' },
     { id: 'eletrica', nome: 'Instalações elétricas e energia', descricao: 'Apps didáticos de Energização Rural e de Projeto de Instalações Elétricas Agroindustriais.' },
-    { id: 'eletronica', nome: 'Eletrônica e simulação', descricao: 'Circuitos simulados em tempo real no navegador, com modelos SPICE.' },
+    { id: 'eletronica', nome: 'Eletrônica e simulação', descricao: 'Circuitos simulados em tempo real com modelos SPICE e campos elétricos, magnéticos e ondas por elementos finitos.' },
     { id: 'automacao', nome: 'Automação e supervisão', descricao: 'Acompanhar e comandar plantas pelo navegador.' },
     { id: 'maquinas', nome: 'Máquinas agrícolas e ensaios', descricao: 'Análise de ensaios de bancada de semeadoras e adubadoras.' },
     { id: 'academico', nome: 'Gestão acadêmica', descricao: 'Organização de aulas, professores, salas e laboratórios.' },
@@ -119,6 +119,17 @@ const APPS = [
         codigo: 'https://github.com/MarlonSigales/simulador-baseado-no-falstad-e-SPICE',
         imagem: 'img/apps/simulador.jpg',
         etiquetas: ['tempo real', 'SPICE', 'microcontrolador', 'aula']
+    },
+    {
+        id: 'campos',
+        ativo: true,
+        categoria: 'eletronica',
+        nome: 'Simulador de Campos (elétrico, magnético e ondas)',
+        descricao: 'Elementos finitos com desenho 3D: capacitores e sensores interdigitados em solo ou grãos (umidade, pH, NPK), solenoides e motores (força, torque, movimento) e micro-ondas ou som (feixe, eco, harmônicas).',
+        url: 'https://marlonsigales.github.io/simulador-de-campo/index.html',
+        codigo: 'https://github.com/MarlonSigales/simulador-de-campo',
+        imagem: 'img/apps/campos.jpg',
+        etiquetas: ['elementos finitos', '3D', 'solo e grãos', 'micro-ondas', 'aula']
     },
     {
         id: 'mqtt',
