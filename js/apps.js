@@ -170,8 +170,8 @@ const APPS = [
         categoria: 'academico',
         nome: 'Gerador de Horários',
         descricao: 'Grade de professores em salas e laboratórios: restrições, ofertas e reofertas, aleatorizar, editar vendo os conflitos e PDF.',
-        url: 'https://ufpel-smart-agriculture.github.io/gerador-de-horarios/',
-        codigo: 'https://github.com/UFPel-Smart-Agriculture/gerador-de-horarios',
+        url: 'https://ufpel-smart-agriculture.github.io/Gerador-de-horarios/',
+        codigo: 'https://github.com/UFPel-Smart-Agriculture/Gerador-de-horarios',
         imagem: 'img/apps/horarios.jpg',
         etiquetas: ['grade horária', 'conflitos', 'PDF']
     },
