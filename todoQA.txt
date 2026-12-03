@@ -41,6 +41,7 @@ Atualizado em 03/11/2026 (versão 2). Os números são fixos (servem de referên
 23 [resolvido 03/12/2026] Novo app: Editor Ladder (categoria "Automação e supervisão"), com figura da tela real (img/apps/ladder.jpg).
    Editor e simulador de ladder com lista de instruções compatível com a família FX3U; código em
    UFPel-Smart-Agriculture/compilador_para_automacao_agricola. Endereço do GitHub Pages a confirmar quando o Pages do repositório for ativado.
+24 [resolvido 03/12/2026] Só o símbolo do Laboratório de Instrumentação Agrícola na Central: tirados os logos da Inova Agro/EMBRAPII e do NIMEq do rodapé (e os arquivos de img/).
 
 === O QUE FALTA
 7 [resolvido 03/11/2026] Endereço do MCDA-C Web.
