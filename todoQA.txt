@@ -56,6 +56,7 @@ Atualizado em 03/11/2026 (versão 2). Os números são fixos (servem de referên
 20 [resolvido 28/11/2026] Conversor para Markdown (MarkItDown da Microsoft via Pyodide) em utilitários, junto do Gerador de QR Code.
 
 21 [resolvido 30/11/2026] Novo app: Simulador de Campos (elétrico, magnético e ondas por elementos finitos), em "Eletrônica e simulação", com figura da tela real (img/apps/campos.jpg).
+22 [resolvido 03/12/2026] Repositório movido para a organização UFPel-Smart-Agriculture/central-de-app; Ádamo de Sousa Araújo junto de Marlon Soares Sigales como desenvolvedor (rodapé, topo, descrição e README).
    Endereço do GitHub Pages a confirmar quando o Pages do repositório for ativado.
 
 === QA (30/11/2026)
