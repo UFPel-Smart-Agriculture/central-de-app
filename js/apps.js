@@ -1,5 +1,5 @@
 /**
- * © 2026 Central de Aplicativos — Marlon Sigales. Todos os direitos reservados; copiar, reproduzir ou alterar exige autorização do autor (ver LICENSE).
+ * © 2026 Central de Aplicativos — Marlon Soares Sigales e Ádamo de Sousa Araújo. Todos os direitos reservados; copiar, reproduzir ou alterar exige autorização dos autores (ver LICENSE).
  *
  * CATÁLOGO DOS APLICATIVOS — este é o único arquivo que precisa mudar para pôr ou tirar um aplicativo.
  *

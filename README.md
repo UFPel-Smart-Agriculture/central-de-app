@@ -59,4 +59,4 @@ tests/              testes
 todoQA.txt          diretrizes, o que foi feito e QA
 ```
 
-© 2026 Marlon Sigales. Todos os direitos reservados (ver LICENSE).
+© 2026 Marlon Soares Sigales e Ádamo de Sousa Araújo. Todos os direitos reservados (ver LICENSE).

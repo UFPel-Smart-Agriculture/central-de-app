@@ -1,5 +1,5 @@
 /**
- * © 2026 Central de Aplicativos — Marlon Sigales. Todos os direitos reservados; copiar, reproduzir ou alterar exige autorização do autor (ver LICENSE).
+ * © 2026 Central de Aplicativos — Marlon Soares Sigales e Ádamo de Sousa Araújo. Todos os direitos reservados; copiar, reproduzir ou alterar exige autorização dos autores (ver LICENSE).
  *
  * Monta a página a partir do catálogo (js/apps.js) e liga o jogo de missões (js/gamificacao.js).
  * Ordem: por categoria; o app em destaque (Gestão de Projetos) vem primeiro, com mais destaque, dentro da sua categoria.

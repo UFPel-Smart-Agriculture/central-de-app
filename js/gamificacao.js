@@ -1,5 +1,5 @@
 /**
- * © 2026 Central de Aplicativos — Marlon Sigales. Todos os direitos reservados; copiar, reproduzir ou alterar exige autorização do autor (ver LICENSE).
+ * © 2026 Central de Aplicativos — Marlon Soares Sigales e Ádamo de Sousa Araújo. Todos os direitos reservados; copiar, reproduzir ou alterar exige autorização dos autores (ver LICENSE).
  *
  * Jogo de missões (o mesmo do Apoio à Escrita de Patentes): cada missão cumprida dá XP, o XP sobe o nível
  * e cada missão rende uma medalha. Conta só o que é feito a partir desta central, neste navegador
