@@ -38,6 +38,10 @@ Atualizado em 03/11/2026 (versão 2). Os números são fixos (servem de referên
 
 19 [resolvido 21/11/2026] Links que davam 404: o Simulador usava "spice" minúsculo, mas o GitHub Pages diferencia maiúsculas (repositório é ...-SPICE); corrigido para .../simulador-baseado-no-falstad-e-SPICE/index.html. Comparador de Dosadores com /index.html. Os dois endereços foram conferidos abrindo o app.
 
+23 [resolvido 03/12/2026] Novo app: Editor Ladder (categoria "Automação e supervisão"), com figura da tela real (img/apps/ladder.jpg).
+   Editor e simulador de ladder com lista de instruções compatível com a família FX3U; código em
+   UFPel-Smart-Agriculture/compilador_para_automacao_agricola. Endereço do GitHub Pages a confirmar quando o Pages do repositório for ativado.
+
 === O QUE FALTA
 7 [resolvido 03/11/2026] Endereço do MCDA-C Web.
 8 [fazer] Outros apps que o usuário quiser incluir: informar nome, endereço e repositório.
@@ -79,3 +83,7 @@ Atualizado em 03/11/2026 (versão 2). Os números são fixos (servem de referên
 - Playwright em 360, 768, 1024 e 1920 px: sem estouro horizontal e sem erro de JavaScript.
 - Abrir Gestão (destaque) → QFD → Conceitual, código do MQTT e Falstad: 120 XP, Projetista, 4 medalhas (Rumo certo primeiro).
 - Figura do Gerador de QR Code: o QR da figura foi gerado localmente, porque o ambiente de teste não acessa o CDN do qrcodejs.
+
+=== QA (03/12/2026)
+- node tests/testes.js: 15 de 15 passaram com o Editor Ladder no catálogo.
+- Playwright em 360, 768, 1024 e 1920 px: cartão do Editor Ladder aparece, figura carrega, sem estouro horizontal e sem erro de JavaScript.

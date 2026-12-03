@@ -143,6 +143,17 @@ const APPS = [
         etiquetas: ['MQTT', 'pós-colheita']
     },
     {
+        id: 'ladder',
+        ativo: true,
+        categoria: 'automacao',
+        nome: 'Editor Ladder',
+        descricao: 'Desenhe programas de CLP em ladder, simule na tela e veja a lista de instruções compatível com a família FX3U. Feito para o ensino.',
+        url: 'https://ufpel-smart-agriculture.github.io/compilador_para_automacao_agricola/index.html',
+        codigo: 'https://github.com/UFPel-Smart-Agriculture/compilador_para_automacao_agricola',
+        imagem: 'img/apps/ladder.jpg',
+        etiquetas: ['CLP', 'ladder', 'simulador', 'ensino']
+    },
+    {
         id: 'dosadores',
         ativo: true,
         categoria: 'maquinas',
