@@ -1,6 +1,6 @@
 # Central de Aplicativos
 
-Página única que reúne os aplicativos web de Marlon Soares Sigales e Ádamo de Sousa Araújo (Engenharia Agrícola, CEng/UFPel · Inova Agro UFPel EMBRAPII),
+Página única que reúne os aplicativos web de Marlon Soares Sigales e Ádamo de Sousa Araújo (Laboratório de Instrumentação Agrícola, Engenharia Agrícola, CEng/UFPel),
 com uma figura e uma linha sobre cada um, agrupados por área. A ideia veio da página
 [Math, Physics, and Engineering Applets](https://www.falstad.com/mathphysics.html) do Prof. Paul Falstad
 ([GitHub](https://github.com/pfalstad)) — obrigado, Professor Falstad, por compartilhar os seus aplicativos.

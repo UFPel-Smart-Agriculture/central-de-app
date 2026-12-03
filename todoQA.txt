@@ -67,6 +67,8 @@ Atualizado em 03/11/2026 (versão 2). Os números são fixos (servem de referên
    Endereço do GitHub Pages a confirmar quando o Pages do repositório for ativado.
 26 [resolvido 03/12/2026] Direitos autorais e créditos com os dois nomes, como em todas as páginas da organização: Marlon Soares Sigales e Ádamo de Sousa Araújo
    (cabeçalho de todos os arquivos, rodapé, LICENSE e README; "autorização dos autores").
+27 [resolvido 03/12/2026] Sem menção à Inova Agro/EMBRAPII: rodapé ("Laboratório de Instrumentação Agrícola · Engenharia Agrícola ·
+   Centro de Engenharias · UFPel"), apresentação, descrição da Gestão de Projetos e README.
 
 === QA (30/11/2026)
 - Novo app 21: Simulador de Campos; node tests/testes.js e Playwright em 360, 768, 1024 e 1920 px.

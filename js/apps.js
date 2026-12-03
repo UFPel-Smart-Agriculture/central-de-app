@@ -37,7 +37,7 @@ const APPS = [
         destaque: true,
         categoria: 'produto',
         nome: 'Gestão de Projetos',
-        descricao: 'Tudo num só: projetos de P&D com macroentregas, cronograma, riscos, QFD, projeto conceitual e preliminar, TRL e relatórios no padrão Inova Agro/EMBRAPII.',
+        descricao: 'Tudo num só: projetos de P&D com macroentregas, cronograma, riscos, QFD, projeto conceitual e preliminar, TRL e relatórios.',
         url: 'https://marlonsigales.github.io/Gest-o-de-projetos/index.html',
         codigo: 'https://github.com/MarlonSigales/Gest-o-de-projetos',
         imagem: 'img/apps/gestao.jpg',
