@@ -114,11 +114,11 @@ const APPS = [
         ativo: true,
         categoria: 'eletronica',
         nome: 'Simulador de Circuitos (Falstad + SPICE)',
-        descricao: 'Circuitos em tempo real como no simulador do Prof. Falstad, com modelos SPICE, não idealidades, microcontrolador em C/Arduino, análises no ngspice e importação do Falstad.',
+        descricao: 'Circuitos em tempo real como no simulador do Prof. Falstad, com modelos SPICE (inclusive optoacopladores e bibliotecas do LTspice), não idealidades, microcontroladores em C com os pinos de Arduino, ESP32, NodeMCU, STM32, AVR e PIC, análises no ngspice, importação do Falstad e montagem em placa perfurada 10 × 10 cm para imprimir.',
         url: 'https://marlonsigales.github.io/simulador-baseado-no-falstad-e-SPICE/index.html',
         codigo: 'https://github.com/MarlonSigales/simulador-baseado-no-falstad-e-SPICE',
         imagem: 'img/apps/simulador.jpg',
-        etiquetas: ['tempo real', 'SPICE', 'microcontrolador', 'aula']
+        etiquetas: ['tempo real', 'SPICE', 'microcontrolador', 'placa perfurada', 'aula']
     },
     {
         id: 'campos',
