@@ -15,7 +15,7 @@
     const RE = new RegExp('(' + chaves.join('|') + ')\\uFE0F?', 'g'), TEM = new RegExp(chaves.join('|'));
     function svg(nome, cls) {
         const c = ICONES[nome];
-        return c ? `<svg class="ic${cls ? ' ' + cls : ''}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-ic="${nome}">${c}</svg>` : '';
+        return c ? `<svg class="ic${cls ? ' ' + cls : ''}" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-ic="${nome}">${c}</svg>` : '';
     }
     const tira = (t) => t.replace(RE, '').replace(/^\s+/, '').replace(/\s{2,}/g, ' ');
     const PULA = new Set(['SCRIPT', 'STYLE', 'TEXTAREA', 'CANVAS', 'CODE', 'PRE']);
