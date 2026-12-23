@@ -10,8 +10,12 @@ HTML, CSS e JavaScript puros, sem servidor e sem bibliotecas externas.
 
 ## O que tem
 
-- **Gestão de Projetos primeiro, em destaque:** é o sistema que faz tudo num só (QFD, projeto conceitual e preliminar, TRL e relatórios).
-- **Apps separados depois, para casos específicos:** Projeto de produto (QFD, Projeto Conceitual), Propriedade intelectual
+- **Todos os apps do mesmo tamanho**, por área. A Gestão de Projetos faz tudo num só (QFD, projeto conceitual e preliminar, TRL e relatórios);
+  por isso o QFD e o Projeto Conceitual separados ficam escondidos (`ativo: false`).
+- **Datas em cada app:** quando o repositório foi criado e a última modificação (e as da própria central, no rodapé).
+  Vêm de `dados/datas.json`, que a Action `.github/workflows/datas.yml` atualiza todo dia e a cada mudança em `js/apps.js`;
+  o que faltar no arquivo a página pergunta direto ao GitHub.
+- **Áreas:** Projeto de produto (Gestão de Projetos), Propriedade intelectual
   (Apoio à Escrita de Patentes), Apoio à decisão (MCDA-C), Instalações elétricas e energia (Projeto Elétrico Agroindustrial,
   Off-grid), Eletrônica e simulação (Simulador de Circuitos Falstad + SPICE, Simulador de Campos e Identificação de Problemas em Placas), Automação e supervisão (Sinótico — Supervisório MQTT) e Utilitários (Gerador de QR Code). Clique na figura ou no
   nome para abrir; "código ↗" leva ao repositório.
@@ -36,7 +40,7 @@ Tudo está em **`js/apps.js`**; não precisa mexer em mais nada.
 - **Esconder sem apagar:** no bloco do app, troque `ativo: true` por `ativo: false`.
 - **Excluir de vez:** apague o bloco do app (de `{` até `},`) e, se quiser, a figura em `img/apps/`.
 - **Pôr um novo:** copie um bloco, troque o `id` e preencha. `url: ''` mostra "endereço a cadastrar".
-- **App em destaque (primeiro da página):** `destaque: true` (hoje só a Gestão de Projetos).
+- **App em destaque (primeiro e maior na categoria):** `destaque: true` (hoje nenhum).
 
 A página, o fluxo, as missões, as medalhas e o XP ignoram sozinhos os apps fora do catálogo, e o progresso já salvo não quebra.
 Depois de mudar, troque o `?v=` em `index.html` para o navegador não usar a versão antiga.

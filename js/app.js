@@ -2,7 +2,8 @@
  * © 2026 Central de Aplicativos — Marlon Soares Sigales e Ádamo de Sousa Araújo. Todos os direitos reservados; copiar, reproduzir ou alterar exige autorização dos autores (ver LICENSE).
  *
  * Monta a página a partir do catálogo (js/apps.js) e liga o jogo de missões (js/gamificacao.js).
- * Ordem: por categoria; o app em destaque (Gestão de Projetos) vem primeiro, com mais destaque, dentro da sua categoria.
+ * Ordem: por categoria; um app com destaque: true (hoje nenhum) viria primeiro e maior dentro da sua categoria.
+ * Cada app mostra quando o repositório foi criado e quando foi modificado pela última vez (js/datas.js).
  */
 
 'use strict';
@@ -28,6 +29,20 @@ const Central = {
         this.montarRegras();
         this.evento('visita');
         this.ligar();
+        this.montarDatas();
+    },
+
+    /** Datas de criação do repositório e da última modificação, em cada app e no rodapé (a da própria central). */
+    async montarDatas() {
+        if (typeof Datas === 'undefined') return;
+        const urls = this.ativos().map((a) => a.codigo).concat(Datas.CENTRAL);
+        const d = await Datas.carregar(urls);
+        document.querySelectorAll('[data-datas]').forEach((el) => {
+            const a = this.app(el.dataset.datas), t = a ? Datas.texto(d[Datas.repoDe(a.codigo)]) : '';
+            el.textContent = t; el.hidden = !t;
+        });
+        const c = d[Datas.repoDe(Datas.CENTRAL)], el = $('#datas-central');
+        if (el) { const t = Datas.texto(c); el.textContent = t ? `Central de Aplicativos: repositório ${t}.` : ''; el.hidden = !t; }
     },
 
     // ------------------------------------------------------------ montagem
@@ -46,7 +61,8 @@ const Central = {
             ${(a.etiquetas || []).map((t) => `<span class="etiqueta">${esc(t)}</span>`).join('')}
             ${a.url ? '' : '<span class="etiqueta etiqueta-aviso">endereço a cadastrar</span>'}
             ${a.codigo ? `<a class="app-codigo" href="${esc(a.codigo)}" target="_blank" rel="noopener" data-codigo="${esc(a.id)}">código ↗</a>` : ''}
-        </div>`;
+        </div>
+        ${a.codigo ? `<p class="app-datas" data-datas="${esc(a.id)}" hidden></p>` : ''}`;
     },
 
     /** O app em destaque, no topo da sua categoria e maior que os demais. */

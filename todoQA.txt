@@ -104,3 +104,10 @@ Atualizado em 03/11/2026 (versão 2). Os números são fixos (servem de referên
 
 === QA (23/12/2026)
 - Figura do MCDA-C (img/apps/mcdac.jpg) trocada pela tela da versão nova (Início, modo Simples).
+
+=== QA (23/12/2026, apps do mesmo tamanho e datas)
+- Gestão de Projetos sem destaque (mesmo tamanho dos outros); QFD e Projeto Conceitual com ativo: false (já estão dentro da Gestão).
+- Datas em cada app (criado em / modificado em) e as da central no rodapé: dados/datas.json gerado pela Action datas.yml
+  (todo dia às 09:17 UTC e a cada mudança em js/apps.js); o que faltar a página busca em api.github.com (cache de 12 h).
+- node tests/testes.js e tests/testes.html: 17 de 17. Playwright em 1280 e 390 px (GitHub simulado): 14 apps, 14 datas, sem
+  destaque, sem estouro horizontal e sem erro de JavaScript.

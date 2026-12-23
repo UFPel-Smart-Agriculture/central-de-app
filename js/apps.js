@@ -10,7 +10,9 @@
  *   sozinhos os apps que não estão ativos. O progresso já guardado no navegador não quebra.
  *
  * PÔR UM APLICATIVO: copie um bloco, troque o id (único, sem espaço) e preencha os campos.
- *   destaque: true = aparece primeiro e maior dentro da sua categoria (hoje: Gestão de Projetos, em Projeto de produto).
+ *   destaque: true = aparece primeiro e maior dentro da sua categoria (hoje nenhum: todos do mesmo tamanho).
+ *   As datas de criação do repositório e da última modificação vêm do GitHub (dados/datas.json, atualizado sozinho pela
+ *   Action .github/workflows/datas.yml; sem o arquivo, a página pergunta direto ao GitHub). Basta o campo codigo.
  *   url vazia ('') = aparece como "endereço a cadastrar", sem botão de abrir.
  */
 
@@ -18,7 +20,7 @@
 
 /** Categorias dos apps separados (para casos específicos), na ordem em que aparecem. */
 const CATEGORIAS = [
-    { id: 'produto', nome: 'Projeto de produto', descricao: 'A Gestão de Projetos (tudo num só) e as fases do projeto em apps separados.' },
+    { id: 'produto', nome: 'Projeto de produto', descricao: 'Projetos de P&D do começo ao fim: QFD, projeto conceitual e preliminar, TRL e relatórios.' },
     { id: 'pi', nome: 'Propriedade intelectual', descricao: 'Do invento ao pedido de patente.' },
     { id: 'decisao', nome: 'Apoio à decisão', descricao: 'Escolher entre alternativas com critérios explícitos.' },
     { id: 'eletrica', nome: 'Instalações elétricas e energia', descricao: 'Apps didáticos de Energização Rural e de Projeto de Instalações Elétricas Agroindustriais.' },
@@ -34,7 +36,6 @@ const APPS = [
     {
         id: 'gestao',
         ativo: true,
-        destaque: true,
         categoria: 'produto',
         nome: 'Gestão de Projetos',
         descricao: 'Tudo num só: projetos de P&D com macroentregas, cronograma, riscos, QFD, projeto conceitual e preliminar, TRL e relatórios.',
@@ -45,7 +46,7 @@ const APPS = [
     },
     {
         id: 'qfd',
-        ativo: true,
+        ativo: false, // escondido: já está dentro da Gestão de Projetos
         categoria: 'produto',
         nome: 'Sistema QFD - Quality Function Deployment',
         descricao: 'Casa da Qualidade: requisitos de cliente e de projeto, matriz QFD, avaliação competitiva e especificações.',
@@ -56,7 +57,7 @@ const APPS = [
     },
     {
         id: 'conceitual',
-        ativo: true,
+        ativo: false, // escondido: já está dentro da Gestão de Projetos
         categoria: 'produto',
         nome: 'Projeto Conceitual',
         descricao: 'Função global, estrutura de funções, princípios de solução, matriz morfológica, concepção e projeto preliminar.',

@@ -168,6 +168,7 @@ a.app-nome:hover { text-decoration: underline; }
 .etiqueta { font-size: 0.75rem; color: var(--suave); background: var(--fundo); border: 1px solid var(--borda); border-radius: 10px; padding: 0 8px; }
 .etiqueta-aviso { color: #7a5a00; background: #fdf6e0; border-color: #ecd9a0; }
 .app-codigo { font-size: 0.82rem; margin-left: auto; }
+.app-datas { font-size: 0.78rem; color: var(--suave); margin: 0.35rem 0 0; }
 
 .card-agradecimento { border-left: 4px solid var(--verde); }
 .links-falstad { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.7rem; }

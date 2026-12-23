@@ -1,0 +1,33 @@
+# Atualiza dados/datas.json (datas de criação e de última modificação de cada aplicativo) todo dia e a cada mudança no catálogo.
+name: Datas dos aplicativos
+on:
+  schedule:
+    - cron: '17 9 * * *'
+  push:
+    branches: [main]
+    paths: ['js/apps.js', 'scripts/datas.js', '.github/workflows/datas.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: datas
+jobs:
+  datas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/datas.js
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Guardar o arquivo (só se mudou alguma data)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados/datas.json
+          if git diff --cached --quiet -- dados/datas.json; then echo "sem mudança"; exit 0; fi
+          # só o carimbo "gerado" mudou? então não vale um commit
+          if [ "$(git diff --cached -- dados/datas.json | grep -c '^[-+] *\"\(criado\|atualizado\)')" = "0" ] && git cat-file -e HEAD:dados/datas.json 2>/dev/null; then git restore --staged dados/datas.json; git checkout -- dados/datas.json; echo "só o carimbo"; exit 0; fi
+          git commit -m "Datas dos aplicativos (automático)"
+          git push

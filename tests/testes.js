@@ -8,7 +8,7 @@
 
 'use strict';
 
-let G, CAT, APP, FLX;
+let G, CAT, APP, FLX; // eslint-disable-line prefer-const
 if (typeof module !== 'undefined' && typeof window === 'undefined') {
     const fs = require('fs'), path = require('path'), vm = require('vm');
     const ctx = { module: { exports: {} } };
@@ -20,6 +20,13 @@ if (typeof module !== 'undefined' && typeof window === 'undefined') {
     G = Gamificacao; CAT = CATEGORIAS; APP = APPS; FLX = FLUXO; // eslint-disable-line no-undef
 }
 
+// Os testes do jogo usam o catálogo com todos os apps ativos (os escondidos no site também entram), para não depender
+// de quais estão à mostra; os testes do catálogo usam o catálogo como está (CATALOGO).
+const CATALOGO = APP;
+APP = APP.map((a) => Object.assign({}, a, { ativo: true }));
+let D;
+if (typeof module !== 'undefined' && typeof window === 'undefined') D = require('../js/datas.js'); else D = Datas; // eslint-disable-line no-undef
+
 const TESTES = [];
 function teste(nome, f) { TESTES.push({ nome, f }); }
 function ok(c, msg) { if (!c) throw new Error(msg || 'condição falsa'); }
@@ -30,7 +37,7 @@ const ids = (lista) => lista.map((x) => x.m.id);
 // ---------------------------------------------------------------- catálogo
 teste('Catálogo: ids únicos, categoria conhecida e campos obrigatórios', () => {
     const vistos = new Set(), cats = new Set(CAT.map((c) => c.id));
-    APP.forEach((a) => {
+    CATALOGO.forEach((a) => {
         ok(/^[a-z0-9-]+$/.test(a.id), `id inválido: ${a.id}`);
         ok(!vistos.has(a.id), `id repetido: ${a.id}`); vistos.add(a.id);
         ok(cats.has(a.categoria), `${a.id}: categoria ${a.categoria} não existe`);
@@ -38,6 +45,21 @@ teste('Catálogo: ids únicos, categoria conhecida e campos obrigatórios', () =
         ok(a.nome && a.descricao, `${a.id}: falta nome ou descrição`);
         ok(a.url === '' || /^https:\/\//.test(a.url), `${a.id}: url deve ser https ou vazia`);
     });
+});
+
+teste('Nenhum app em destaque; QFD e Projeto Conceitual escondidos (já estão na Gestão de Projetos)', () => {
+    ok(!CATALOGO.some((a) => a.destaque), 'nenhum destaque');
+    ok(CATALOGO.find((a) => a.id === 'gestao').ativo, 'Gestão à mostra');
+    ok(!CATALOGO.find((a) => a.id === 'qfd').ativo && !CATALOGO.find((a) => a.id === 'conceitual').ativo, 'QFD e Conceitual escondidos');
+});
+
+teste('Datas: repositório tirado do link do código e texto em dd/mm/aaaa', () => {
+    igual(D.repoDe('https://github.com/MarlonSigales/QFD'), 'marlonsigales/qfd');
+    igual(D.repoDe('https://github.com/UFPel-Smart-Agriculture/central-de-app.git#x'), 'ufpel-smart-agriculture/central-de-app');
+    igual(D.repoDe(''), null);
+    igual(D.texto({ criado: '2025-03-04T10:00:00Z', atualizado: '2026-12-23T17:02:50Z' }), 'criado em 04/03/2025 · modificado em 23/12/2026');
+    igual(D.texto(null), '');
+    CATALOGO.filter((a) => a.ativo && a.codigo).forEach((a) => ok(D.repoDe(a.codigo), `${a.id}: link do código sem repositório`));
 });
 
 teste('Fluxo aponta só para apps do catálogo', () => {
