@@ -70,7 +70,7 @@ const Central = {
         return `<li class="app-item app-item-destaque"><div class="destaque" data-app="${esc(a.id)}">
             ${this.linkApp(a, this.figura(a), 'app-fig')}
             <div class="app-texto">
-                <span class="destaque-rotulo">comece por aqui</span>
+                <span class="destaque-rotulo">em destaque</span>
                 <div class="app-titulo"><h2>${this.linkApp(a, esc(a.nome), 'app-nome')}</h2><span class="app-estado" data-estado="${esc(a.id)}"></span></div>
                 <p>${esc(a.descricao)}</p>
                 ${a.url ? `<p><a class="btn btn-primary" href="${esc(a.url)}" target="_blank" rel="noopener" data-abrir="${esc(a.id)}">Abrir ${esc(a.nome)} ▶</a></p>` : ''}

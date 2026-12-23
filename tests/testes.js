@@ -100,22 +100,19 @@ teste('Níveis: limites e fração', () => {
 });
 
 // ---------------------------------------------------------------- conquistas
-teste('Rumo certo só vale se a Gestão de Projetos for o primeiro app aberto', () => {
+teste('Nenhum app tem prioridade: sem missão de começar pela Gestão e a sugestão muda com o dia', () => {
+    ok(!G.MISSOES.some((m) => m.id === 'rumo-certo'), 'missão Rumo certo retirada');
     let e = G.novoEstado();
-    ['gestao', 'qfd', 'conceitual'].forEach((id) => { e = G.registrar(e, 'abrir', id, APP, FLX, '2026-11-03').estado; });
-    ok(e.medalhas['rumo-certo'] && e.medalhas['fluxo-projeto'], 'gestão primeiro + fluxo');
-    let f = G.novoEstado();
-    ['qfd', 'gestao'].forEach((id) => { f = G.registrar(f, 'abrir', id, APP, FLX, '2026-11-03').estado; });
-    ok(!f.medalhas['rumo-certo'], 'começou pelo QFD');
-});
-
-teste('Próxima missão: começa pela Gestão e avança sozinha', () => {
-    let e = G.novoEstado();
-    igual(G.proximaMissao(e, APP, FLX).alvo, { abrir: 'gestao' });
-    e = G.registrar(e, 'abrir', 'gestao', APP, FLX, '2026-11-03').estado;
-    igual(G.proximaMissao(e, APP, FLX).missao.id, 'fluxo-projeto'); igual(G.proximaMissao(e, APP, FLX).alvo, { abrir: 'qfd' });
-    const apps = APP.filter((a) => a.id !== 'gestao');
-    igual(G.proximaMissao(G.novoEstado(), apps, FLX).missao.id, 'primeiro-passo', 'sem Gestão, a missão Rumo certo some');
+    igual(G.proximaMissao(e, APP, FLX).missao.id, 'primeiro-passo');
+    const ativos = APP.filter((a) => a.ativo && a.url).map((a) => a.id);
+    ok(ativos.includes(G.proximaMissao(e, APP, FLX).alvo.abrir), 'sugere um app do catálogo');
+    // a sugestão inicial não é sempre a mesma: em 30 dias seguidos aparecem vários apps
+    const vistos = new Set(); const RealDate = Date;
+    for (let k = 0; k < 30; k++) { globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.length ? a : [2026, 0, 1 + k, 12])); } }; vistos.add(G.proximaMissao(G.novoEstado(), APP, FLX).alvo.abrir); }
+    globalThis.Date = RealDate;
+    ok(vistos.size >= 5, 'a sugestão gira entre os apps: ' + [...vistos].join(', '));
+    e = G.registrar(e, 'abrir', 'qfd', APP, FLX, '2026-11-03').estado;
+    igual(G.proximaMissao(e, APP, FLX).missao.id, 'fluxo-projeto', 'depois do primeiro app, segue para a próxima missão');
 });
 
 teste('Progresso da versão 1 (conquistas) é aproveitado', () => {
@@ -147,7 +144,7 @@ teste('Apagar o bloco de um app do fluxo: fluxo e missões se ajustam', () => {
     const apps = APP.filter((a) => a.id !== 'conceitual');
     let e = G.novoEstado();
     ['qfd', 'gestao'].forEach((id) => { e = G.registrar(e, 'abrir', id, apps, FLX, '2026-11-03').estado; });
-    ok(e.medalhas['fluxo-projeto'] && e.medalhas['rumo-certo'] === undefined, 'fluxo com 2 fases (QFD aberto antes da Gestão)');
+    ok(e.medalhas['fluxo-projeto'], 'fluxo com 2 fases');
 });
 
 teste('Catálogo sem apps não quebra', () => {

@@ -38,7 +38,9 @@ const Gamificacao = (() => {
         return fluxo.map((f) => f.app).filter((id) => ok.has(id));
     };
     const abriu = (e, id) => !!e.abertos[id];
-    const primeiroSemAbrir = (e, ids) => ids.find((id) => !abriu(e, id)) || null;
+    /** Nenhum app tem prioridade: a sugestão começa num app diferente a cada dia (fixo durante o dia). */
+    const giro = (ids, dia) => { if (!ids.length) return ids; let h = 0; for (const c of String(dia || '')) h = (h * 31 + c.charCodeAt(0)) >>> 0; const k = h % ids.length; return ids.slice(k).concat(ids.slice(0, k)); };
+    const primeiroSemAbrir = (e, ids, dia) => giro(ids, dia || hoje()).find((id) => !abriu(e, id)) || null;
 
     function exigir(apps, ids) {
         const ok = new Set(appsContaveis(apps).map((a) => a.id));
@@ -53,18 +55,11 @@ const Gamificacao = (() => {
      */
     const MISSOES = [
         {
-            id: 'rumo-certo', icone: '🎯', nome: 'Rumo certo', bonus: 10,
-            texto: 'Começar pela Gestão de Projetos: abrir ela antes dos outros apps.',
-            requer: (apps) => exigir(apps, ['gestao']),
-            feita: (e) => e.sequencia[0] === 'gestao',
-            alvo: (e) => (e.sequencia.length ? null : { abrir: 'gestao' })
-        },
-        {
             id: 'primeiro-passo', icone: '🚀', nome: 'Primeiro passo', bonus: 5,
             texto: 'Abrir um aplicativo pela central.',
             requer: (apps) => (appsContaveis(apps).length ? [] : null),
             feita: (e) => Object.keys(e.abertos).length >= 1,
-            alvo: (_e, _ids, apps) => ({ abrir: appsContaveis(apps)[0].id })
+            alvo: (e, _ids, apps) => ({ abrir: primeiroSemAbrir(e, appsContaveis(apps).map((a) => a.id)) })
         },
         {
             id: 'fluxo-projeto', icone: '🧭', nome: 'Fluxo de projeto', bonus: 25,

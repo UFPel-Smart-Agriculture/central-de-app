@@ -111,3 +111,8 @@ Atualizado em 03/11/2026 (versão 2). Os números são fixos (servem de referên
   (todo dia às 09:17 UTC e a cada mudança em js/apps.js); o que faltar a página busca em api.github.com (cache de 12 h).
 - node tests/testes.js e tests/testes.html: 17 de 17. Playwright em 1280 e 390 px (GitHub simulado): 14 apps, 14 datas, sem
   destaque, sem estouro horizontal e sem erro de JavaScript.
+
+=== QA (23/12/2026, Gestão sem prioridade)
+- Missão "Rumo certo" (começar pela Gestão) retirada; "Primeiro passo" e as missões de abrir vários apps sugerem um app
+  que muda a cada dia (fixo durante o dia), em vez de sempre o primeiro do catálogo. Rótulo do destaque (sem uso) neutro.
+- node tests/testes.js e tests/testes.html: 16 de 16. Página sem erro de JavaScript.
