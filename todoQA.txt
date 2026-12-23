@@ -72,6 +72,10 @@ Atualizado em 03/11/2026 (versão 2). Os números são fixos (servem de referên
 28 [resolvido 17/12/2026] Página "quebrada" (ícones gigantes): na troca dos emojis por ícones o css/style.css mudou sem trocar
    o ?v=, e o navegador seguiu com o CSS antigo, sem o tamanho dos svg.ic. Corrigido: ?v= de todos os arquivos trocado e
    width/height="1em" no próprio <svg> (o ícone fica pequeno mesmo com CSS antigo em cache).
+29 [resolvido 23/12/2026] Novo app: Identificação de Problemas em Placas, em "Eletrônica e simulação", com figura da tela real (img/apps/placas.jpg).
+
+=== QA (23/12/2026)
+- Novo app 29: node tests/testes.js e Playwright em 360, 768, 1024 e 1920 px; endereço no GitHub Pages conferido.
 
 === QA (30/11/2026)
 - Novo app 21: Simulador de Campos; node tests/testes.js e Playwright em 360, 768, 1024 e 1920 px.

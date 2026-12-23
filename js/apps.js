@@ -22,7 +22,7 @@ const CATEGORIAS = [
     { id: 'pi', nome: 'Propriedade intelectual', descricao: 'Do invento ao pedido de patente.' },
     { id: 'decisao', nome: 'Apoio à decisão', descricao: 'Escolher entre alternativas com critérios explícitos.' },
     { id: 'eletrica', nome: 'Instalações elétricas e energia', descricao: 'Apps didáticos de Energização Rural e de Projeto de Instalações Elétricas Agroindustriais.' },
-    { id: 'eletronica', nome: 'Eletrônica e simulação', descricao: 'Circuitos simulados em tempo real com modelos SPICE e campos elétricos, magnéticos e ondas por elementos finitos.' },
+    { id: 'eletronica', nome: 'Eletrônica e simulação', descricao: 'Circuitos simulados em tempo real com modelos SPICE, campos elétricos, magnéticos e ondas por elementos finitos e reparo de placas.' },
     { id: 'automacao', nome: 'Automação e supervisão', descricao: 'Acompanhar e comandar plantas pelo navegador.' },
     { id: 'maquinas', nome: 'Máquinas agrícolas e ensaios', descricao: 'Análise de ensaios de bancada de semeadoras e adubadoras.' },
     { id: 'academico', nome: 'Gestão acadêmica', descricao: 'Organização de aulas, professores, salas e laboratórios.' },
@@ -130,6 +130,17 @@ const APPS = [
         codigo: 'https://github.com/MarlonSigales/simulador-de-campo',
         imagem: 'img/apps/campos.jpg',
         etiquetas: ['elementos finitos', '3D', 'solo e grãos', 'micro-ondas', 'aula']
+    },
+    {
+        id: 'placas',
+        ativo: true,
+        categoria: 'eletronica',
+        nome: 'Identificação de Problemas em Placas',
+        descricao: 'Acha o defeito comparando com uma placa boa: nós, componentes e footprints reconhecidos na foto, banco de medições com prints do osciloscópio, netlist SPICE com simulação do sinal nó a nó e solução proposta por IA.',
+        url: 'https://marlonsigales.github.io/identificacaoDeProblemasEmPlacas/',
+        codigo: 'https://github.com/MarlonSigales/identificacaoDeProblemasEmPlacas',
+        imagem: 'img/apps/placas.jpg',
+        etiquetas: ['reparo de placas', 'osciloscópio', 'SPICE', 'IA']
     },
     {
         id: 'mqtt',
