@@ -84,7 +84,7 @@ const APPS = [
         descricao: 'Metodologia multicritério construtivista (Ensslin et al.) em 17 passos, com o complemento ELECTRE de Roy.',
         url: 'https://marlonsigales.github.io/metodologia-multicriterio-de-apoio-a-decisao/index.html',
         codigo: 'https://github.com/MarlonSigales/metodologia-multicriterio-de-apoio-a-decisao',
-        imagem: 'img/apps/mcdac.jpg',
+        imagem: 'img/apps/mcdac.jpg?v=20261223b',
         etiquetas: ['MCDA-C', 'ELECTRE']
     },
     {

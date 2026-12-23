@@ -101,3 +101,6 @@ Atualizado em 03/11/2026 (versão 2). Os números são fixos (servem de referên
 === QA (03/12/2026)
 - node tests/testes.js: 15 de 15 passaram com o Editor Ladder no catálogo.
 - Playwright em 360, 768, 1024 e 1920 px: cartão do Editor Ladder aparece, figura carrega, sem estouro horizontal e sem erro de JavaScript.
+
+=== QA (23/12/2026)
+- Figura do MCDA-C (img/apps/mcdac.jpg) trocada pela tela da versão nova (Início, modo Simples).
