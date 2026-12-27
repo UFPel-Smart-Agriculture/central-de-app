@@ -192,10 +192,10 @@ const APPS = [
         ativo: true,
         categoria: 'utilitarios',
         nome: 'Gerador de QR Code',
-        descricao: 'Cole um link e gere o QR Code dele.',
+        descricao: 'Cole um link e baixe o QR Code em PNG ou SVG. Funciona sem internet.',
         url: 'https://marlonsigales.github.io/gerador-de-qrcode-por-link/gerador-de-qrcode.html',
         codigo: 'https://github.com/MarlonSigales/gerador-de-qrcode-por-link',
-        imagem: 'img/apps/qrcode.jpg',
+        imagem: 'img/apps/qrcode.jpg?v=20261227a',
         etiquetas: ['QR Code']
     },
     {
