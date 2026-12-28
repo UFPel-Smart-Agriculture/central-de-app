@@ -1,5 +1,5 @@
 /**
- * © 2026 Central de Aplicativos — Marlon Soares Sigales e Ádamo de Sousa Araújo. Todos os direitos reservados; copiar, reproduzir ou alterar exige autorização dos autores (ver LICENSE).
+ * © 2026 Central de Aplicativos — Marlon Soares Sigales e Ádamo de Sousa Araújo. Código aberto (licença MIT): pode copiar, alterar e distribuir, desde que mantenha a autoria e cite este repositório (ver LICENSE).
  *
  * Datas de cada aplicativo: quando o repositório foi criado e quando o app foi modificado pela última vez.
  *  1. dados/datas.json — gerado pela Action .github/workflows/datas.yml (todo dia e a cada mudança no catálogo), com a data

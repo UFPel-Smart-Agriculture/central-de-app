@@ -1,5 +1,5 @@
 /**
- * © 2026 Central de Aplicativos — Marlon Soares Sigales e Ádamo de Sousa Araújo. Todos os direitos reservados; copiar, reproduzir ou alterar exige autorização dos autores (ver LICENSE).
+ * © 2026 Central de Aplicativos — Marlon Soares Sigales e Ádamo de Sousa Araújo. Código aberto (licença MIT): pode copiar, alterar e distribuir, desde que mantenha a autoria e cite este repositório (ver LICENSE).
  *
  * Testes automáticos do catálogo e da gamificação. Rodam no navegador (tests/testes.html) ou no Node:
  *   node tests/testes.js

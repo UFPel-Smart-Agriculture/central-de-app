@@ -1,4 +1,4 @@
-// © 2026 Central de Aplicativos — Marlon Soares Sigales e Ádamo de Sousa Araújo. Todos os direitos reservados (ver LICENSE).
+// © 2026 Central de Aplicativos — Marlon Soares Sigales e Ádamo de Sousa Araújo. Código aberto (licença MIT): pode copiar, alterar e distribuir, desde que mantenha a autoria e cite este repositório (ver LICENSE).
 // Gera dados/datas.json: para cada repositório do catálogo (campo codigo de js/apps.js, ativos ou não) e o da própria central,
 // a data de criação do repositório e a do último commit do ramo principal. Roda na Action .github/workflows/datas.yml
 // (Node 20, fetch nativo). Uso local: GITHUB_TOKEN=... node scripts/datas.js

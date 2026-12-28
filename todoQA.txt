@@ -1,4 +1,4 @@
-© 2026 Central de Aplicativos — Marlon Soares Sigales e Ádamo de Sousa Araújo. Todos os direitos reservados; copiar, reproduzir ou alterar exige autorização dos autores (ver LICENSE).
+© 2026 Central de Aplicativos — Marlon Soares Sigales e Ádamo de Sousa Araújo. Código aberto (licença MIT): pode copiar, alterar e distribuir, desde que mantenha a autoria e cite este repositório (ver LICENSE).
 
 TODO / QA — Central de Aplicativos
 Marcadores: [fazer] [futuro] [resolvido] [rejeitado]
@@ -119,3 +119,5 @@ Atualizado em 03/11/2026 (versão 2). Os números são fixos (servem de referên
 
 [resolvido — 27/12/2026] Curadoria de dez/2026: os apps ganharam link de volta para esta Central; figura e descrição do Gerador de QR Code atualizadas.
    QA: 16 testes ok.
+
+[resolvido — 27/12/2026] Licença da Central: MIT, com "Como citar" (README e CITATION.cff). Vale só para a Central; cada aplicativo segue a própria licença.
