@@ -1,5 +1,5 @@
 /**
- * © 2026 Central de Aplicativos — Marlon Soares Sigales e Ádamo de Sousa Araújo. Código aberto (licença MIT): pode copiar, alterar e distribuir, desde que mantenha a autoria e cite este repositório (ver LICENSE).
+ * © 2026 Central de Aplicativos — Marlon Soares Sigales e Ádamo de Sousa Araújo. Todos os direitos reservados; copiar, reproduzir ou alterar exige autorização dos autores (ver LICENSE).
  *
  * CATÁLOGO DOS APLICATIVOS — este é o único arquivo que precisa mudar para pôr ou tirar um aplicativo.
  *
