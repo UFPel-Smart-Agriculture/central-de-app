@@ -65,8 +65,8 @@ todoQA.txt          diretrizes, o que foi feito e QA
 
 ## Como citar
 
-SIGALES, Marlon Soares; ARAÚJO, Ádamo de Sousa. **Central de Aplicativos**. Pelotas: UFPel, 2026. Software. Disponível em: https://ufpel-smart-agriculture.github.io/central-de-app/. Código: https://github.com/UFPel-Smart-Agriculture/central-de-app. Acesso em: dia mês ano.
+SIGALES, Marlon Soares; ARAÚJO, Ádamo de Sousa; *et al.* **Central de Aplicativos**. Pelotas: UFPel, 2026. Software. Disponível em: https://ufpel-smart-agriculture.github.io/central-de-app/. Código: https://github.com/UFPel-Smart-Agriculture/central-de-app. Acesso em: dia mês ano.
 
-O GitHub também gera a citação em BibTeX e APA no botão "Cite this repository" (arquivo `CITATION.cff`).
+Lista completa dos autores: [AUTORES.md](AUTORES.md). O GitHub também gera a citação em BibTeX e APA no botão "Cite this repository" (arquivo `CITATION.cff`).
 
 © 2026 Marlon Soares Sigales e Ádamo de Sousa Araújo. Todos os direitos reservados; copiar, reproduzir ou alterar exige autorização dos autores (ver LICENSE).
