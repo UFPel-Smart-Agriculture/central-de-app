@@ -1,37 +1,37 @@
 {
- "gerado": "2026-12-27T19:57:17.751Z",
+ "gerado": "2026-12-28T00:59:26.594Z",
  "repos": {
   "marlonsigales/gest-o-de-projetos": {
    "criado": "2026-09-28T17:56:05Z",
-   "atualizado": "2026-12-27T19:56:16Z"
+   "atualizado": "2026-12-28T00:40:56Z"
   },
   "marlonsigales/qfd": {
    "criado": "2025-08-20T14:23:35Z",
-   "atualizado": "2026-12-27T19:56:18Z"
+   "atualizado": "2026-12-28T00:40:36Z"
   },
   "marlonsigales/projetoconceitual": {
    "criado": "2026-10-27T03:23:50Z",
-   "atualizado": "2026-12-27T19:56:21Z"
+   "atualizado": "2026-12-28T00:40:38Z"
   },
   "marlonsigales/apoio-escrita-patentes": {
    "criado": "2026-11-04T01:47:31Z",
-   "atualizado": "2026-12-27T19:56:31Z"
+   "atualizado": "2026-12-28T00:40:45Z"
   },
   "marlonsigales/metodologia-multicriterio-de-apoio-a-decisao": {
    "criado": "2026-09-24T20:57:11Z",
-   "atualizado": "2026-12-27T19:56:43Z"
+   "atualizado": "2026-12-28T00:40:47Z"
   },
   "marlonsigales/app-projetos-de-instalacoes-eletricas-agroindustriais": {
    "criado": "2026-09-24T18:29:18Z",
-   "atualizado": "2026-12-27T19:56:23Z"
+   "atualizado": "2026-12-28T00:40:43Z"
   },
   "marlonsigales/projeto-solar-offgrid": {
    "criado": "2026-10-24T20:20:17Z",
-   "atualizado": "2026-12-27T19:56:44Z"
+   "atualizado": "2026-12-28T00:40:40Z"
   },
   "marlonsigales/simulador-baseado-no-falstad-e-spice": {
    "criado": "2026-11-18T03:15:01Z",
-   "atualizado": "2026-12-27T19:56:25Z"
+   "atualizado": "2026-12-28T00:40:51Z"
   },
   "marlonsigales/simulador-de-campo": {
    "criado": "2026-12-01T01:01:07Z",
@@ -39,11 +39,11 @@
   },
   "marlonsigales/identificacaodeproblemasemplacas": {
    "criado": "2026-12-23T01:38:29Z",
-   "atualizado": "2026-12-27T19:56:29Z"
+   "atualizado": "2026-12-27T21:27:33Z"
   },
   "marlonsigales/mqtt-cliente-supervisorio": {
    "criado": "2026-10-28T19:37:02Z",
-   "atualizado": "2026-12-27T19:56:36Z"
+   "atualizado": "2026-12-28T00:58:45Z"
   },
   "ufpel-smart-agriculture/compilador_para_automacao_agricola": {
    "criado": "2026-12-03T12:53:42Z",
@@ -55,19 +55,19 @@
   },
   "ufpel-smart-agriculture/gerador-de-horarios": {
    "criado": "2026-12-03T13:32:08Z",
-   "atualizado": "2026-12-27T19:56:34Z"
+   "atualizado": "2026-12-28T00:40:49Z"
   },
   "marlonsigales/gerador-de-qrcode-por-link": {
    "criado": "2026-09-24T22:49:02Z",
-   "atualizado": "2026-12-27T19:56:47Z"
+   "atualizado": "2026-12-28T00:46:06Z"
   },
   "marlonsigales/conversormarkitdown": {
    "criado": "2026-11-28T18:11:00Z",
-   "atualizado": "2026-12-27T19:56:49Z"
+   "atualizado": "2026-12-28T00:46:08Z"
   },
   "ufpel-smart-agriculture/central-de-app": {
    "criado": "2026-12-03T13:04:26Z",
-   "atualizado": "2026-12-27T19:56:51Z"
+   "atualizado": "2026-12-28T00:58:47Z"
   }
  }
 }
