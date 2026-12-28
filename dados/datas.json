@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-28T00:59:26.594Z",
+ "gerado": "2026-12-28T01:21:18.655Z",
  "repos": {
   "marlonsigales/gest-o-de-projetos": {
    "criado": "2026-09-28T17:56:05Z",
-   "atualizado": "2026-12-28T00:40:56Z"
+   "atualizado": "2026-12-28T01:14:04Z"
   },
   "marlonsigales/qfd": {
    "criado": "2025-08-20T14:23:35Z",
@@ -59,15 +59,15 @@
   },
   "marlonsigales/gerador-de-qrcode-por-link": {
    "criado": "2026-09-24T22:49:02Z",
-   "atualizado": "2026-12-28T00:46:06Z"
+   "atualizado": "2026-12-28T01:21:09Z"
   },
   "marlonsigales/conversormarkitdown": {
    "criado": "2026-11-28T18:11:00Z",
-   "atualizado": "2026-12-28T00:46:08Z"
+   "atualizado": "2026-12-28T01:21:10Z"
   },
   "ufpel-smart-agriculture/central-de-app": {
    "criado": "2026-12-03T13:04:26Z",
-   "atualizado": "2026-12-28T00:58:47Z"
+   "atualizado": "2026-12-28T01:20:52Z"
   }
  }
 }
