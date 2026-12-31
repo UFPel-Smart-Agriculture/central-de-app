@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-30T17:08:04.526Z",
+ "gerado": "2026-12-31T17:19:35.872Z",
  "repos": {
   "marlonsigales/gest-o-de-projetos": {
    "criado": "2026-09-28T17:56:05Z",
@@ -31,7 +31,7 @@
   },
   "marlonsigales/simulador-baseado-no-falstad-e-spice": {
    "criado": "2026-11-18T03:15:01Z",
-   "atualizado": "2026-12-28T22:30:07Z"
+   "atualizado": "2026-12-30T17:38:09Z"
   },
   "marlonsigales/simulador-de-campo": {
    "criado": "2026-12-01T01:01:07Z",
@@ -55,7 +55,7 @@
   },
   "ufpel-smart-agriculture/gerador-de-horarios": {
    "criado": "2026-12-03T13:32:08Z",
-   "atualizado": "2026-12-30T14:57:48Z"
+   "atualizado": "2026-12-31T15:09:39Z"
   },
   "marlonsigales/gerador-de-qrcode-por-link": {
    "criado": "2026-09-24T22:49:02Z",
@@ -67,7 +67,7 @@
   },
   "ufpel-smart-agriculture/central-de-app": {
    "criado": "2026-12-03T13:04:26Z",
-   "atualizado": "2026-12-29T17:23:14Z"
+   "atualizado": "2026-12-30T17:08:04Z"
   }
  }
 }
