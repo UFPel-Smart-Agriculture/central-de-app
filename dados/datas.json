@@ -1,5 +1,5 @@
 {
- "gerado": "2027-01-01T17:34:51.991Z",
+ "gerado": "2027-01-02T16:24:34.888Z",
  "repos": {
   "marlonsigales/gest-o-de-projetos": {
    "criado": "2026-09-28T17:56:05Z",
@@ -15,7 +15,7 @@
   },
   "marlonsigales/apoio-escrita-patentes": {
    "criado": "2026-11-04T01:47:31Z",
-   "atualizado": "2026-12-28T22:29:48Z"
+   "atualizado": "2027-01-02T01:51:03Z"
   },
   "marlonsigales/metodologia-multicriterio-de-apoio-a-decisao": {
    "criado": "2026-09-24T20:57:11Z",
@@ -55,7 +55,7 @@
   },
   "ufpel-smart-agriculture/gerador-de-horarios": {
    "criado": "2026-12-03T13:32:08Z",
-   "atualizado": "2027-01-01T15:35:02Z"
+   "atualizado": "2027-01-02T14:21:11Z"
   },
   "marlonsigales/gerador-de-qrcode-por-link": {
    "criado": "2026-09-24T22:49:02Z",
@@ -67,7 +67,7 @@
   },
   "ufpel-smart-agriculture/central-de-app": {
    "criado": "2026-12-03T13:04:26Z",
-   "atualizado": "2026-12-31T17:19:35Z"
+   "atualizado": "2027-01-01T17:34:52Z"
   }
  }
 }
